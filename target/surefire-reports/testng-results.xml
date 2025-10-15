@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-10-10T00:25:57 IST" name="Suite" finished-at="2025-10-10T00:25:58 IST" duration-ms="600">
+    <groups>
+    </groups>
+    <test started-at="2025-10-10T00:25:57 IST" name="Test" finished-at="2025-10-10T00:25:58 IST" duration-ms="600">
+      <class name="FirstTest.NewTest1">
+        <test-method is-config="true" signature="launch()[pri:0, instance:FirstTest.NewTest1@305ffe9e]" started-at="2025-10-10T00:25:57 IST" name="launch" finished-at="2025-10-10T00:25:57 IST" duration-ms="36" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launch -->
+        <test-method signature="f()[pri:0, instance:FirstTest.NewTest1@305ffe9e]" started-at="2025-10-10T00:25:57 IST" name="f" finished-at="2025-10-10T00:25:57 IST" duration-ms="117" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- f -->
+        <test-method is-config="true" signature="close()[pri:0, instance:FirstTest.NewTest1@305ffe9e]" started-at="2025-10-10T00:25:58 IST" name="close" finished-at="2025-10-10T00:25:58 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- close -->
+      </class> <!-- FirstTest.NewTest1 -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+  <suite started-at="2025-10-10T00:25:58 IST" name="Suite (1)" finished-at="2025-10-10T00:25:58 IST" duration-ms="14">
+    <groups>
+    </groups>
+    <test started-at="2025-10-10T00:25:58 IST" name="Test" finished-at="2025-10-10T00:25:58 IST" duration-ms="14">
+      <class name="ThirdTest.NewTest3">
+        <test-method is-config="true" signature="launch()[pri:0, instance:ThirdTest.NewTest3@194fad1]" started-at="2025-10-10T00:25:58 IST" name="launch" finished-at="2025-10-10T00:25:58 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launch -->
+        <test-method signature="Truck()[pri:0, instance:ThirdTest.NewTest3@194fad1]" started-at="2025-10-10T00:25:58 IST" name="Truck" finished-at="2025-10-10T00:25:58 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Truck -->
+        <test-method is-config="true" signature="close()[pri:0, instance:ThirdTest.NewTest3@194fad1]" started-at="2025-10-10T00:25:58 IST" name="close" finished-at="2025-10-10T00:25:58 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- close -->
+      </class> <!-- ThirdTest.NewTest3 -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite (1) -->
+  <suite started-at="2025-10-10T00:25:58 IST" name="Suite (0)" finished-at="2025-10-10T00:25:58 IST" duration-ms="12">
+    <groups>
+    </groups>
+    <test started-at="2025-10-10T00:25:58 IST" name="Test" finished-at="2025-10-10T00:25:58 IST" duration-ms="12">
+      <class name="SecomdTest.NewTest23">
+        <test-method is-config="true" signature="launch()[pri:0, instance:SecomdTest.NewTest23@55cb6996]" started-at="2025-10-10T00:25:58 IST" name="launch" finished-at="2025-10-10T00:25:58 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launch -->
+        <test-method signature="Launch()[pri:0, instance:SecomdTest.NewTest23@55cb6996]" started-at="2025-10-10T00:25:58 IST" name="Launch" finished-at="2025-10-10T00:25:58 IST" duration-ms="4" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Launch -->
+        <test-method is-config="true" signature="close()[pri:0, instance:SecomdTest.NewTest23@55cb6996]" started-at="2025-10-10T00:25:58 IST" name="close" finished-at="2025-10-10T00:25:58 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- close -->
+      </class> <!-- SecomdTest.NewTest23 -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite (0) -->
+  <suite started-at="2025-10-10T00:25:58 IST" name="Master Suite" finished-at="2025-10-10T00:25:58 IST" duration-ms="0">
+    <groups>
+    </groups>
+  </suite> <!-- Master Suite -->
+</testng-results>
